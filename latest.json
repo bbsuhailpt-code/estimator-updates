@@ -1,11 +1,11 @@
 {
-  "version": "2.0.2",
-  "notes": "AI is now a floating chat that never blocks your work; minimise it and it keeps working in the background.",
-  "pub_date": "2026-11-27T07:23:45Z",
+  "version": "2.0.3",
+  "notes": "RAC Pro link: quantities.json written on every save and when a project opens; 'Linked to RAC Pro' shown in the top bar.",
+  "pub_date": "2026-12-07T11:44:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOS9nMGlVWCtpSnM3WW5yc3orMDY0NmxYaWlnY2ROZnRCbkNBK0h0dXBWYXE5bUxBZFJycXRkYk9wTzdXTHNqRHlMakIyL1dLZ05wMzRSMmZCUWpYUkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzY0MjE3CWZpbGU6RXN0aW1hdG9yXzIuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMgpLbTY0UkZjT2pmR0NaQTF4eFM3L3AzNFlQbjBvdUI0WFZoR2JHaUxJaDZJYUIxbEZ2di94eVhXUVdERnNURU9oeEFSSmRLNjFYUXpZYzlybWN0MDBBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXdsVW00bTBqQzA3VjlGMFdLb2Z3WG40RnB4VFBKSW5JRGVVS0NmeTgweHFpeVZsRU5pQkxqckx1YzZBTzdCK25QZTZ4eThOTnhMaFBtNWZ4V3locnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQzODg2CWZpbGU6RXN0aW1hdG9yXzIuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMwpvcEZNcFd3UTYwMmNYd2N0N1dkMFUzck5ZZStmUHU4RUlnVWRXV1BaV21rZ1BrTnpSMTlsNGY5Rkt6eEdBOWNkaTVmZ2Vkck5WWkdpaFRmVjBkc0dBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.3_x64-setup.exe"
     }
   }
 }
