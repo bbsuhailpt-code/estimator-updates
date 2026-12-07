@@ -1,11 +1,11 @@
 {
-  "version": "2.0.3",
-  "notes": "RAC Pro link: quantities.json written on every save and when a project opens; 'Linked to RAC Pro' shown in the top bar.",
-  "pub_date": "2026-12-07T11:44:55Z",
+  "version": "2.0.4",
+  "notes": "BOQ check can load the linked RAC Pro BOQ (Main or a variation); lines linked with Estimator quantities count as checked; reload notice when RAC Pro changes it.",
+  "pub_date": "2026-12-07T12:22:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXdsVW00bTBqQzA3VjlGMFdLb2Z3WG40RnB4VFBKSW5JRGVVS0NmeTgweHFpeVZsRU5pQkxqckx1YzZBTzdCK25QZTZ4eThOTnhMaFBtNWZ4V3locnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQzODg2CWZpbGU6RXN0aW1hdG9yXzIuMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMwpvcEZNcFd3UTYwMmNYd2N0N1dkMFUzck5ZZStmUHU4RUlnVWRXV1BaV21rZ1BrTnpSMTlsNGY5Rkt6eEdBOWNkaTVmZ2Vkck5WWkdpaFRmVjBkc0dBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXlLNWtLR3ZuWlpKUVlMaXFodXUyUzRNRnUrY0REZGVnd0NNY0ErMjRHZjRoMUdoVkZNdkc4bnF5dERpMTlRcU1yK1BkeXByb1grdUszbHVCL2NnTmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ2MTU1CWZpbGU6RXN0aW1hdG9yXzIuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNAp3MXJKSHQ4ZVRYWk1SRFZsS0xLTU9wMi9nQWdma2FRQlZMRVVUUmh0VDFVYldOb0lpVGYyNnNiK2FCU0FQOXJDWkFGWTVDRm1rTGUxamVnMzJoOEZBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.4_x64-setup.exe"
     }
   }
 }
