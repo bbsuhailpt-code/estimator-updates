@@ -1,11 +1,11 @@
 {
-  "version": "2.0.6",
-  "notes": "Hide the left panel to the side (\u2039 handle or [ key). Drawing switcher above the drawing with previous / next. Remove bottom report tabs with \u00d7 or right-click (View brings them back). Report starts folded.",
-  "pub_date": "2026-12-11T08:22:48Z",
+  "version": "2.0.7",
+  "notes": "Phone access: open Estimator on any phone (view only) through a link served by this PC. Tailscale is built in. Turn on in Settings \u2192 Phone access.",
+  "pub_date": "2026-12-11T14:07:58Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTRLRitSd1M1Vytmd0p5elFJblY2ZHBSWnk1SE5ibmtidWRKMHNCSTZiaGxsa2dMa3hJQWdDQkJQaTVqQjUvSzY2OVJOMzEwc0RsTG9wM3g2NUtrandJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc3MzYxCWZpbGU6RXN0aW1hdG9yXzIuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNgpyY3Z0dWxGeTJpZW4vcXEwNUszY1FOYTVaQlVJdXJMcTVDTzF5THk4MmU2QmtsVkdlMVhwLzh3clByNVdQRC85a0RUelIvMmszeEJEWE9uOHZxZzZCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTBlZW5VZE51cENrOW56YlZMZVR1alhZT21Uang2WE4yRG5WTlFIUEJUN2lFNklyYlJudGo4bEZ3dWdPcDhMaHUwWkN2d1Z0Lzd1cXJrR0lWZzM1U0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4MDYzCWZpbGU6RXN0aW1hdG9yXzIuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNwpjcUdWSlBweDNhYXlFRVl3c2pLVFQzZTBVakZ0L3N2UmY3QmZtZVNhdHBFL0pNem9KalFKOVVIOUc5cXJva3d6ekh1T1BmNzU3VEtoWW54NHNjS0lDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.7_x64-setup.exe"
     }
   }
 }
