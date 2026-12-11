@@ -1,11 +1,11 @@
 {
-  "version": "2.0.4",
-  "notes": "BOQ check can load the linked RAC Pro BOQ (Main or a variation); lines linked with Estimator quantities count as checked; reload notice when RAC Pro changes it.",
-  "pub_date": "2026-12-07T12:22:41Z",
+  "version": "2.0.5",
+  "notes": "Select one count point, rectangle or line inside an item to move it or delete just that one. Editing clears the re-check mark; new Checked buttons to clear it. Drawing list shows REVISED / NEW tags for drawings changed in this revision.",
+  "pub_date": "2026-12-11T07:16:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXlLNWtLR3ZuWlpKUVlMaXFodXUyUzRNRnUrY0REZGVnd0NNY0ErMjRHZjRoMUdoVkZNdkc4bnF5dERpMTlRcU1yK1BkeXByb1grdUszbHVCL2NnTmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ2MTU1CWZpbGU6RXN0aW1hdG9yXzIuMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNAp3MXJKSHQ4ZVRYWk1SRFZsS0xLTU9wMi9nQWdma2FRQlZMRVVUUmh0VDFVYldOb0lpVGYyNnNiK2FCU0FQOXJDWkFGWTVDRm1rTGUxamVnMzJoOEZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXdBRGNpMDkrSGFtNkE1L09JM1J5d2x1SnBvTERKeENlVjl4UmEvOVV4TUE3S2NaYXFNQkFMRTFWTERONE5HMXdZYW5tQnJLVW1vdENzbDgrV1U4dEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTczNDA4CWZpbGU6RXN0aW1hdG9yXzIuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNQpVVzdQWUJPd0dNNWZ0QU5iRUFKZDk2dUM5bmRLSUFkdDNEeGd4VnZzdjl5TkRUcWRVOUUzeG16V1duSDl2NGtnbWJhcGpZdVBsK1k1ZisxdHdWRzhCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.5_x64-setup.exe"
     }
   }
 }
