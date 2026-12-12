@@ -1,11 +1,11 @@
 {
-  "version": "2.0.7",
-  "notes": "Phone access: open Estimator on any phone (view only) through a link served by this PC. Tailscale is built in. Turn on in Settings \u2192 Phone access.",
-  "pub_date": "2026-12-11T14:07:58Z",
+  "version": "2.0.8",
+  "notes": "Duplicate drawings (revised file replaces all copies and asks to recalibrate). Zones: show one part of a DWG sheet (Ground floor, First floor) as its own drawing. Drawing layouts: AutoCAD-style paper sheets with legend and title block, exported as PDF.",
+  "pub_date": "2026-12-12T05:43:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTBlZW5VZE51cENrOW56YlZMZVR1alhZT21Uang2WE4yRG5WTlFIUEJUN2lFNklyYlJudGo4bEZ3dWdPcDhMaHUwWkN2d1Z0Lzd1cXJrR0lWZzM1U0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4MDYzCWZpbGU6RXN0aW1hdG9yXzIuMC43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuNwpjcUdWSlBweDNhYXlFRVl3c2pLVFQzZTBVakZ0L3N2UmY3QmZtZVNhdHBFL0pNem9KalFKOVVIOUc5cXJva3d6ekh1T1BmNzU3VEtoWW54NHNjS0lDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTVaOXBLU0VtMHVGZzJIcG1xUU03QVJiTitqZ1lqQVlHN3ZwdWFSVUpXbEVRYmI2eFFDU2tzMTU4TUphbkRHZjF2ZUdVeGdDczdhajJSbWg2bVAxK1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU0MjEyCWZpbGU6RXN0aW1hdG9yXzIuMC44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuOAowRW0yQWlQSlBMK0hQNkM4aWtweWR0ampUZ0xxUnVxZTBMYUM3Z1dwRGtGdTdKMlZOeXp2UkNEd3VxczFOS2FKcFBFMzY4ekJUdWhWOXRoc0Y4TXlBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.8_x64-setup.exe"
     }
   }
 }
