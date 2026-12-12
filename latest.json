@@ -1,11 +1,11 @@
 {
-  "version": "2.0.9",
-  "notes": "Trade and room boxes now show every choice when clicked; typing filters the list.",
-  "pub_date": "2026-12-12T06:51:11Z",
+  "version": "2.0.10",
+  "notes": "Electrical quick picks (sockets, floor box, lights, power provision, LED strip, track channel). Vertical runs added to linear items. Track channel worked out in 2 m / 1 m pieces.",
+  "pub_date": "2026-12-12T07:21:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXdHM210eGFEV2ZKRE9oRFpVVG41NTlVK3dnaGozWE1icTR3amVFcW14OFM2dHFJSDluY2hnclhmS0w3UWtHUnBIQm1zeVV3dkYrbjNiMDJqSWFPY0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU4MjYzCWZpbGU6RXN0aW1hdG9yXzIuMC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuOQpxR0FnR3owbjkrNXNud1FjL2xkejE1bkhYSzZ6cnBudzlyNVB3Q0V1Tk85T0svcjdZamp0dzMraEliWGJydjV6VWFXY045WFVhZVFqNTNkM2NzV0VEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTRHVDltYlRBcDRSTzVGeHp1eTQwWW4xM2FGRlgzM1IyTldvUDI3LzhZRzdPdzVOYUZmRzc4K0NnZm5sczBYU0J4U0NJYTJvcDJwRTZVN2VVTzRUWXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDYwMDYyCWZpbGU6RXN0aW1hdG9yXzIuMC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEwCnZHcStjam42aEpLazV2REhhVVQrVG9TUUJuZ3VhaFl3a1RhczZmYkpGZDdsRytERVVnVGRjWStORkR1TXNmV05OYUpUZjJIdmNaQ3c1QXVRMW1ZbkN3PT0K",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.10_x64-setup.exe"
     }
   }
 }
