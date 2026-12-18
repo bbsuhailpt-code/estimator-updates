@@ -1,11 +1,11 @@
 {
-  "version": "2.0.13",
-  "notes": "Drawing folders: group drawings in folders (even inside folders), and multi-page PDFs can go straight into a named folder.",
-  "pub_date": "2026-12-18T08:03:05Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTV2T1Y4Q2E0YU4zYjY3dURIc1pqK2J6NlFRWjFyd3lyY2JyRlVDVUJHQU9RcmtlcnVUUjIvM0Y3NFpMam1nZ2ZuM1FhWWZGME5wTUo4cmprVDJzZ2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgwOTcxCWZpbGU6RXN0aW1hdG9yXzIuMC4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjEzCmR5d2lkamNmRWFNd3BxUnlGeW42SXJ4ZmRLaExsdXd3ZXgwU256L0wzVmVwWnJKUW44TlpydXlIMTdTd25JRWRVMFIvc2FlY3RCV25KcTdCWFlPeERBPT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.13_x64-setup.exe"
-    }
-  }
+    "version":  "2.0.14",
+    "notes":  "Safer numbers: counts round up, no negative quantities, and warnings before Excel export and when calibrating.",
+    "pub_date":  "2026-12-18T13:28:14Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTdpVUFvWlYvdnZQWkhDWUt4Y2ExdzZObldDeldFZ0diVmpkdVd2emFoT2JIZUNrMkdvZE9FNHBkMk1nOHNUd0l0NGVTQzk2V0llWDNRUnhFWlN2VlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjAwNDg2CWZpbGU6RXN0aW1hdG9yXzIuMC4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE0CkI2ZkxWQlg1VVo2ZkJramF2azhtR0wyakY5dG1JdlhBMDhlcEJJVmRIUTZLeUx3a1Y3SWxwbGhNQy9QcTZPOHloSGJFU2F0a3VkSlBSYWtiTVplRUN3PT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.14_x64-setup.exe"
+                                         }
+                  }
 }
