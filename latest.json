@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.14",
-    "notes":  "Safer numbers: counts round up, no negative quantities, and warnings before Excel export and when calibrating.",
-    "pub_date":  "2026-12-18T13:28:14Z",
+    "version":  "2.0.15",
+    "notes":  "Joinery lines: measure a fixed length on the drawing with the ruler button.",
+    "pub_date":  "2026-12-19T06:21:27Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTdpVUFvWlYvdnZQWkhDWUt4Y2ExdzZObldDeldFZ0diVmpkdVd2emFoT2JIZUNrMkdvZE9FNHBkMk1nOHNUd0l0NGVTQzk2V0llWDNRUnhFWlN2VlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjAwNDg2CWZpbGU6RXN0aW1hdG9yXzIuMC4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE0CkI2ZkxWQlg1VVo2ZkJramF2azhtR0wyakY5dG1JdlhBMDhlcEJJVmRIUTZLeUx3a1Y3SWxwbGhNQy9QcTZPOHloSGJFU2F0a3VkSlBSYWtiTVplRUN3PT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.14_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTg2UmJnblJvRndkNjNVSUk5THdHbkhmcHk4T2g0WFFtNEZXVHhQNi9jRWZrSmxVd2VMRDlGM2p6ZjF4SFlWQTV5MmtFVmRyd2doWXNuVzFyZEs0SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYxMjcwCWZpbGU6RXN0aW1hdG9yXzIuMC4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE1CmlsdW1nRFAxcC9TVUp4bEtoUXY0a05EVE9kRk1BSDkzNjU4V25Vd1hvRWRXNzRHREdPazM0RmtaVktPK1pWU1NNU0lHSDlUdE5yV2dHbHMwVFVqSkRRPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.15_x64-setup.exe"
                                          }
                   }
 }
