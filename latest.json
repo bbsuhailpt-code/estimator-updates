@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.15",
-    "notes":  "Joinery lines: measure a fixed length on the drawing with the ruler button.",
-    "pub_date":  "2026-12-19T06:21:27Z",
+    "version":  "2.0.16",
+    "notes":  "Joinery lines: measure along a polyline, and several lines add up.",
+    "pub_date":  "2026-12-19T07:05:52Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTg2UmJnblJvRndkNjNVSUk5THdHbkhmcHk4T2g0WFFtNEZXVHhQNi9jRWZrSmxVd2VMRDlGM2p6ZjF4SFlWQTV5MmtFVmRyd2doWXNuVzFyZEs0SVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYxMjcwCWZpbGU6RXN0aW1hdG9yXzIuMC4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE1CmlsdW1nRFAxcC9TVUp4bEtoUXY0a05EVE9kRk1BSDkzNjU4V25Vd1hvRWRXNzRHREdPazM0RmtaVktPK1pWU1NNU0lHSDlUdE5yV2dHbHMwVFVqSkRRPT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.15_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTJzTitqNjNrNTV0T052eHZnaFlmZ1RFbGY5UXRXemdsVEJzMXZvS3d2TXdkbThaN3hSeW9jQ21LeGZlbE1NeEtiZ0FCMnlkMXdxeHFLRjN5a3VidEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjYzOTQyCWZpbGU6RXN0aW1hdG9yXzIuMC4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE2Cmh5SThQcGxkWWVLOXUwYU9jY01FS2k0WUpqM3BpUldndHNBUE9VbVo0ZHJMSnlwa202NS9ud3FrazNXZXdldW1wVHdyZ1ZMM3libG5DRGtiVHJhZUJBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.16_x64-setup.exe"
                                          }
                   }
 }
