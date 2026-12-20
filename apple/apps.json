@@ -18,7 +18,37 @@
       "size": 5297742,
       "minOSVersion": "26.0",
       "versions": [
-        { "version": "2.0.13", "buildVersion": "1", "date": "2026-11-21", "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/Estimator-2.0.13.ipa", "size": 5297742, "minOSVersion": "26.0" }
+        {
+          "version": "2.0.13",
+          "buildVersion": "1",
+          "date": "2026-11-21",
+          "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/Estimator-2.0.13.ipa",
+          "size": 5297742,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "DuoCAD",
+      "bundleIdentifier": "com.duocad.DuoCAD",
+      "developerName": "DuoCAD",
+      "subtitle": "2D CAD for iPhone Duo",
+      "localizedDescription": "2D CAD with DXF import and export and DWG import.",
+      "iconURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/DuoCAD-icon.png",
+      "version": "1.0",
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/DuoCAD-1.0.ipa",
+      "size": 2995350,
+      "minOSVersion": "27.1",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/DuoCAD-1.0.ipa",
+          "size": 2995350,
+          "minOSVersion": "27.1"
+        }
       ]
     }
   ],
