@@ -50,6 +50,29 @@
           "minOSVersion": "27.1"
         }
       ]
+    },
+    {
+      "name": "Infinity Play",
+      "bundleIdentifier": "com.infinityplay.InfinityPlay",
+      "developerName": "Infinity Play",
+      "subtitle": "Jellyfin and IPTV player",
+      "localizedDescription": "Plays your own Jellyfin library and IPTV playlists. Licensed under GPL-3.0; source code: https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/InfinityPlay-1.0-source.tar.gz",
+      "iconURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/InfinityPlay-icon.png",
+      "version": "1.0",
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/InfinityPlay-1.0.ipa",
+      "size": 14852445,
+      "minOSVersion": "18.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "downloadURL": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/apple/InfinityPlay-1.0.ipa",
+          "size": 14852445,
+          "minOSVersion": "18.0"
+        }
+      ]
     }
   ],
   "news": []
