@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.17",
-    "notes":  "Tidier screens: better fit on small windows, clearer measure buttons, cleaner drawing and CAD bars, and one date style.",
-    "pub_date":  "2026-12-19T09:34:20Z",
+    "version":  "2.0.18",
+    "notes":  "Many fixes: CAD saving keeps text and block tags, safer deleting and team work, and more accurate counts and exports.",
+    "pub_date":  "2026-12-21T05:02:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXpjNXJNeE80VFBvK0NpSWpGY0twY2pSejZXMVVmNGhYYThBVXErc3poY2RFTmxLTm4wd3NiZmxsZXhHMmZ2bVRrMFBXOUpiYkhrL2lkckQxM3kvU2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcyODQ0CWZpbGU6RXN0aW1hdG9yXzIuMC4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE3CjBjbDhTOEo1MlNiajVaamJmU0pPUmc0ZDMrNmpkcjBMNFFjN3hUM2NWNERPeXN4ZVFuU0FnREFFKzV4MkhMM1Z0Z2sxYVUrNk5GWHp6MzlLSGV5ekJ3PT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.17_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTNqK0duUm11Z0x6aXJWTmtUNFUwVkZJYXZ6UUVuL1dKMURTTEIzU2N1WENEbllZK3EvTlE4UlRrZU4yOWhoMnFWU0xESktrQ3hDSHhMRFN3N2VycndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5MzA0CWZpbGU6RXN0aW1hdG9yXzIuMC4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE4Ci9Pdm9UcjQzOFNFUW5Xenh0cExJcVgvQkxQZCtTZ2tmV0FScS96SUZieXJuTDBacjNPajBObTc2aExCM05sZ3Y2cEwzREVQblA0V2JrNzlRVy9MakRBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.18_x64-setup.exe"
                                          }
                   }
 }
