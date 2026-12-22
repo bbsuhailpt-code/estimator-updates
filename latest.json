@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.21",
-    "notes":  "Quantities are now sorted floor, wall, joinery, electrical, then others, and you can change that order.",
-    "pub_date":  "2026-12-22T09:14:11Z",
+    "version":  "2.0.22",
+    "notes":  "Drawings open on a white page, and joinery sub-lines grey out when ticked In BOQ.",
+    "pub_date":  "2026-12-22T12:02:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTFWNks0Qkg1WXNVV1lkRjZmUjlPVkZrcVFFb0JjVGlKNE5neXVYbFZPa1FQUEszcEl3WmVjTHpFVUIrRzBFNmJnKzhLSzJwVzVqUVFyQWJOVHVwM2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMwODM3CWZpbGU6RXN0aW1hdG9yXzIuMC4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIxCnF1U0lFZmcyVXlEeVZwY3dLU3dlTE9ZZTdraSthSnY3Zk5hdXlTWjJHeWVKZ2l4d09ZVlRzdHZ2RGJwUE96WXp4ajBNTkdMbndGb0haVUZmamNtY0JnPT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.21_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTl3NkpuL2xIQ1krTThXSkdVanZXMXBtQ1FQaVBqamlFUHBFRTI5R1FJT2hNYjA3bjAraFhlZENESUhGaERia1lxWFlZV2dGWDBhNSsraENOeGQ0T2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQwOTM2CWZpbGU6RXN0aW1hdG9yXzIuMC4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIyCjdSeVg3OTNxbFJ1MDRuNDNTcU1nYzVBNWMwdzl0bElidVBDMFRxb2dVeEs5amJERTk2ZkcvUkRoVVdjMXUvNzB4NjNKTDFYaW5heFgwb3M1SHIzSkRBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.22_x64-setup.exe"
                                          }
                   }
 }
