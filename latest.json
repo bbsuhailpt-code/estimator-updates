@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.19",
-    "notes":  "You can now set the number of sets on a joinery item.",
-    "pub_date":  "2026-12-21T07:23:40Z",
+    "version":  "2.0.20",
+    "notes":  "Tick items as added to your BOQ in Quantities; serial numbers now start at 1 in each room.",
+    "pub_date":  "2026-12-22T08:31:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTFVRjRuckNBMjB3R0VMK2ZxeEMxVEtOVnBleHlYV0ZlVVJVMTc5OE1QbU95N0liSzRLMWkrSEdwZVBZTUtYT2FjNURZOGFCQXdLUjBPcm5JQmJqOVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3ODAwCWZpbGU6RXN0aW1hdG9yXzIuMC4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjE5CmV2dHhoYkVYaCtEOEQ1VXdIOXk5ZXZwWEtkY0lnLzBDNVlXRlJaamZaYjBNZ0pvS0h6bXdFRHpJSGxDZkpJbmlDVEkxZ2FWMkljbE1yeFlWa1UrREF3PT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.19_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXpkN2hzdTVDcU9oUlJQTWJKbERYQVBPOWVJWGhkTWRDb1BrZWIyOXVsN2xwYjIrc1R6eC9pU3pKUmtsNERpSWNaNVd1a0xzTXQ5UUFYTUhQbU04ZUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI4MjU0CWZpbGU6RXN0aW1hdG9yXzIuMC4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIwCnRjeUg0MVNKajU5b0Y3NmtJMnp0d1lST2lxYXlZNDRIMkk4QnJVNmZpMDg5Z0QxUlR1S2tOcUE2WEhmRjhVY0tiUG1MYnZrQW50SmtReFZhb1I1OUJBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.20_x64-setup.exe"
                                          }
                   }
 }
