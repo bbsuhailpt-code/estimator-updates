@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.22",
-    "notes":  "Drawings open on a white page, and joinery sub-lines grey out when ticked In BOQ.",
-    "pub_date":  "2026-12-22T12:02:30Z",
+    "version":  "2.0.23",
+    "notes":  "Change keyboard shortcuts from the Shortcuts button; Joinery is Ctrl+J.",
+    "pub_date":  "2026-12-29T07:17:45Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTl3NkpuL2xIQ1krTThXSkdVanZXMXBtQ1FQaVBqamlFUHBFRTI5R1FJT2hNYjA3bjAraFhlZENESUhGaERia1lxWFlZV2dGWDBhNSsraENOeGQ0T2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQwOTM2CWZpbGU6RXN0aW1hdG9yXzIuMC4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIyCjdSeVg3OTNxbFJ1MDRuNDNTcU1nYzVBNWMwdzl0bElidVBDMFRxb2dVeEs5amJERTk2ZkcvUkRoVVdjMXUvNzB4NjNKTDFYaW5heFgwb3M1SHIzSkRBPT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.22_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTQyamtpUlFSb3I5cGdQa283R0psWStJTHpzMUdQcEoydTNDbkxHNzlmY3MzT3kwbGtGM3orL0FaVFNTL0NGODZqVFR5eXdPaHZYTDJwY0J2VWVWV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI4NjQ3CWZpbGU6RXN0aW1hdG9yXzIuMC4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIzClh0UjdyZ2ExdzRjSGVjYm03M21UVEpqdk5WRHNsZEp2TXJkMDB4ODZPdUxTaHlNUzRvNkRkcUNXMG4wdXVVT0VBSExJY21SSHRYdmZyN05adDkrT0JBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.23_x64-setup.exe"
                                          }
                   }
 }
