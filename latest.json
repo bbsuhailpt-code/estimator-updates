@@ -1,11 +1,11 @@
 {
-    "version":  "2.0.23",
-    "notes":  "Change keyboard shortcuts from the Shortcuts button; Joinery is Ctrl+J.",
-    "pub_date":  "2026-12-29T07:17:45Z",
+    "version":  "2.0.24",
+    "notes":  "Add your own quick picks, shared with all PCs, and counted items now show plan symbols with a legend.",
+    "pub_date":  "2026-12-29T08:04:48Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTQyamtpUlFSb3I5cGdQa283R0psWStJTHpzMUdQcEoydTNDbkxHNzlmY3MzT3kwbGtGM3orL0FaVFNTL0NGODZqVFR5eXdPaHZYTDJwY0J2VWVWV2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI4NjQ3CWZpbGU6RXN0aW1hdG9yXzIuMC4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjIzClh0UjdyZ2ExdzRjSGVjYm03M21UVEpqdk5WRHNsZEp2TXJkMDB4ODZPdUxTaHlNUzRvNkRkcUNXMG4wdXVVT0VBSExJY21SSHRYdmZyN05adDkrT0JBPT0K",
-                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.23_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOTVVUVNwb1lOcUZnMmx5U1ByK1d5V2p3K09kZERxYjNPeER4V2xHeW1Kd0hadzZORXQ5bDZta0lUUlNPeWJ4eXRVL050ZEx0ZUUyZmNzcmJteDVWYUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMxNDY5CWZpbGU6RXN0aW1hdG9yXzIuMC4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjI0ClRxbGpxYXJ1RjNPL21VeXpaaFd4Zk5pamM2UHhPZ09zaXh1K0xQTm52U2hxSmtoT1pzV2phbEk5U3RtYTJDK3ZZYUc2Y05WYXIvL3JsbGluVk10V0RBPT0K",
+                                             "url":  "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_2.0.24_x64-setup.exe"
                                          }
                   }
 }
