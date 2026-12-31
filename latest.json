@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0",
-  "notes": "Major update: new violet look and logo, and 53 fixes to drawings, quantities, team work and saving.",
-  "pub_date": "2026-12-31T06:38:32Z",
+  "version": "3.0.1",
+  "notes": "Window buttons lined up, split window in the new look, and no more overlapping buttons or cut-off menus.",
+  "pub_date": "2026-12-31T07:10:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXhqT2M4WHBsbDNBZXNRb3RlYXhXOVh2cytwSkhQZVRjb0VDYzBDR21UenV1bnM4RnZlYjltSEl6dTVtUmVyWGtPbUp4Q2ZYMDBaWXkvMzVNY01UcXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MDgwCWZpbGU6RXN0aW1hdG9yXzMuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjAuMAprSnlYajMveUZJdXlUWVNHN0dzdlRubko4ZW8zQzFNZmNpQktQblFmdk9zWDJRT2hTZ05qdGdtOUhaWFB3SktqQmdmSGx3eTFGbVFJOTNwcy83UGFBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_3.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdG5aUWNSNUYxOXdjWWJrQ2hVTFJlNWhzZnY3VEpTVEc5ZUJqSUlkVW0wcU83WHd2eEd6TWtwR3loME5iMDZQdDhqMjZocjM4Qmg3ZE5Ecnhjd0RyUVZRTDJJS2J0bEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAxMDIxCWZpbGU6RXN0aW1hdG9yXzMuMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjAuMQpGR2g3clIyQkZxaWpXNXczcXd0eVI5ckxUMklWR252cytqelFRby8yZ3VXZ005RmVZT05MZTlveG1HR0JlR2NTU0JML0JqUmJRZ0NLUEJRRGJNakhDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/installers/Estimator_3.0.1_x64-setup.exe"
     }
   }
 }
