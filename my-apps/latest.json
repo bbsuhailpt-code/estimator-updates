@@ -1,0 +1,9 @@
+{
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHJzaWduIHNlY3JldCBrZXkKUlVSSnZSb0R4VXlnbTRwZmxETXVXdXM4WHhwNis0YWVnRHZxNUF6UEl0MFFEMzFLTHFBc3poZ3Fuc01jWnBwSWJYQldWN3dwc0xDTDFGSC9RV2JoU1RFaXVXNnlhdHNlT2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHZlcnNpb246MS4wLjAKL1BrTXVXMDRHdm50cmZlaHZsSThXenp4UmlaYVJrUWFsL2wyRkg5aVNiNzZIYldiNlF1T1I3MDlhMmZCUW9kY1AxTi9OOEk3SGowbzMzTnBDVWplRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/estimator-updates/main/my-apps/MyApps.exe"
+    }
+  },
+  "version": "1.0.0"
+}
